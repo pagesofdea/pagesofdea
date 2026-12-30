@@ -2,7 +2,7 @@
 - 👀 I’m interested in web programming
 - 🌱 I’m currently learning html, javascript, and css
 - 💞️ I’m looking to collaborate on projects in building portfolio web for programmer
-- 📫 How to reach me, by instagram @pagesofdear
+- 📫 How to reach me, by instagram 
 
 <!---
 pagesofdea/pagesofdea is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
